@@ -28,13 +28,13 @@ The standard aims to be well defined, robust and anticipate both current and fut
 
 **The following actions take place  in the following locations:**  
 1. Timestamping monitoring data: in sensors and the performance database (PDB).  
-2. Error identification and data cleaning: in sensors and the PDB.  
-3. Processing raw monitoring data into variables as defined in the Appendix: in sensors and the PDB.  
-4. Addition of annual climate data: in PDB.  
-5. Alerts for unexpected monitoring data and informing relevant stakeholders: this could be an additional service of an APP provider.  
-6. Aggregating performance data from household level to the level of a street, block, neighborhood or other level: in an external or client application.  
-7. Visualization of monitoring data: in an external or client application.  
-8. Compiling the annual energy performance overview (for the Dutch case: the "EPV Jaaroverzicht") and management report: in an external or client application.  
+2. Error identification and data cleaning: in the PDB. APP's may also apply additional cleaning.  
+3. Processing raw monitoring data into variables as defined in the Appendix: in the PDB.  
+4. Addition of annual climate data: in an APP.  
+5. Alerts for unexpected monitoring data and informing relevant stakeholders: there is a log in the PDB. APP's can query this log. Alerts could be an additional service of an PDB or APP provider.  
+6. Aggregating performance data from household level to the level of a street, block, neighborhood or other level: in an APP.  
+7. Visualization of monitoring data: in an APP.  
+8. Compiling the annual energy performance overview (for the Dutch case: the "EPV Jaaroverzicht") and management report: in an APP.  
 
 ## System overview  
 
